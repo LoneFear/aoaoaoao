@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nirvana Guitars</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+<div class="logo">🎸 NIRVANA GUITARS</div>
+
+<nav>
+<a href="index.html">Главная</a>
+<a href="catalog.html">Каталог</a>
+<a href="about.html">О нас</a>
+<a href="contact.html">Контакты</a>
+</nav>
+
+<div class="buttons">
+<a href="login.html">Вход</a>
+<a href="register.html">Регистрация</a>
+<a href="cart.html">🛒</a>
+</div>
+</header>
+
+<section class="hero">
+<h1>PLAY THE SOUND OF GRUNGE</h1>
+<p>Гитары для настоящего рок‑звучания</p>
+<a class="btn" href="catalog.html">Смотреть каталог</a>
+</section>
+
+<section class="catalog-preview">
+<h2>Популярные гитары</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d">
+<h3>Fender Stratocaster</h3>
+<p>1200€</p>
+<button onclick="addToCart('Fender Stratocaster',1200)">В корзину</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1">
+<h3>Gibson Les Paul</h3>
+<p>1500€</p>
+<button onclick="addToCart('Gibson Les Paul',1500)">В корзину</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1525201548942-d8732f6617a0">
+<h3>Ibanez RG</h3>
+<p>900€</p>
+<button onclick="addToCart('Ibanez RG',900)">В корзину</button>
+</div>
+
+</div>
+</section>
+
+<section class="features">
+<h2>Почему выбирают нас</h2>
+<div class="grid">
+<div>🎸 Большой выбор</div>
+<div>⚡ Быстрая доставка</div>
+<div>🔥 Рок‑стиль</div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Nirvana Guitars</p>
+<a href="admin/login.html">Admin</a>
+</footer>
+
+<script src="js/cart.js"></script>
+</body>
+</html>

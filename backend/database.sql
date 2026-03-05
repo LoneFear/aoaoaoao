@@ -1,0 +1,21 @@
+
+CREATE TABLE users(
+id INT PRIMARY KEY AUTO_INCREMENT,
+name VARCHAR(100),
+email VARCHAR(100),
+password VARCHAR(255),
+role VARCHAR(20)
+);
+
+CREATE TABLE products(
+id INT PRIMARY KEY AUTO_INCREMENT,
+name VARCHAR(200),
+price DECIMAL(10,2),
+description TEXT
+);
+
+CREATE TABLE orders(
+id INT PRIMARY KEY AUTO_INCREMENT,
+user_id INT,
+status VARCHAR(50)
+);
